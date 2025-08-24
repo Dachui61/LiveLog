@@ -1,0 +1,46 @@
+{
+  "name": "personal-productivity-backend",
+  "version": "1.0.0",
+  "description": "Backend for personal productivity platform",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "egg-bin dev",
+    "debug": "egg-bin debug",
+    "test": "npm run lint -- --fix && npm run test-local",
+    "test-local": "egg-bin test",
+    "cov": "egg-bin cov",
+    "lint": "eslint .",
+    "ci": "npm run lint && npm run cov"
+  },
+  "dependencies": {
+    "egg": "^2.15.1",
+    "egg-scripts": "^2.11.0",
+    "sequelize": "^6.6.2",
+    "pg": "^8.6.0",
+    "redis": "^3.1.2",
+    "elasticsearch": "^16.7.1",
+    "bull": "^3.20.0",
+    "jsonwebtoken": "^8.5.1",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "egg-bin": "^4.11.0",
+    "egg-ci": "^1.11.0",
+    "egg-mock": "^3.21.0",
+    "eslint": "^7.28.0",
+    "eslint-config-egg": "^7.5.1"
+  },
+  "engines": {
+    "node": ">=10.0.0"
+  },
+  "ci": {
+    "version": "10, 12, 14"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "author": "Trae AI",
+  "license": "MIT"
+}
